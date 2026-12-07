@@ -154,4 +154,4 @@ El protocolo **SPI** es un bus **síncrono de alta velocidad** diseñado para in
 
 ## Declaración de Uso de Inteligencia Artificial
 
-> **Nota de transparencia:** Este documento fue transcrito, corregido ortográficamente y estructurado en formato Markdown con el apoyo de un modelo de Inteligencia Artificial (Gemini) a partir de apuntes manuscritos tomados en clase. La IA se empleó para digitalizar el contenido de las fotografías, precisar detalles técnicos (como la polaridad de las resistencias *pull-up*, los pines por defecto en el ESP32 y la definición de `CPOL`/`CPHA`) y generar diagramas visuales en Mermaid para facilitar su estudio y publicación en GitHub.
+Este documento fue transcrito, corregido ortográficamente y estructurado en formato Markdown con el apoyo de un modelo de Inteligencia Artificial (Gemini) a partir de apuntes manuscritos tomados en clase. La IA se empleó para digitalizar el contenido de las fotografías, precisar detalles técnicos (como la polaridad de las resistencias *pull-up*, los pines por defecto en el ESP32 y la definición de `CPOL`/`CPHA`) y generar diagramas visuales en Mermaid para facilitar su estudio y publicación en GitHub.
